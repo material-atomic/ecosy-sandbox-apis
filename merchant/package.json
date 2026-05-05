@@ -1,0 +1,14 @@
+{
+  "name": "ecosy-sandbox-apis-merchant",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "wrangler": "^4.87.0"
+  },
+  "dependencies": {
+    "@ecosy/hoapp": "^0.2.1",
+    "hono": "^4.12.16"
+  }
+}

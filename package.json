@@ -1,0 +1,14 @@
+{
+  "name": "ecosy-sandbox-apis",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.8.3"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  }
+}
