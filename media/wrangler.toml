@@ -1,0 +1,4 @@
+name = "ecosy-sandbox-apis-media"
+main = "src/index.ts"
+compatibility_date = "2026-04-21"
+workers_dev = false

@@ -2,3 +2,13 @@ name = "ecosy-sandbox-apis-auth"
 main = "src/index.ts"
 compatibility_date = "2026-04-21"
 workers_dev = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ecosy-sandbox-auth"
+database_id = "REPLACE_WITH_D1_ID"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "RL_KV"
+id = "REPLACE_WITH_KV_ID"

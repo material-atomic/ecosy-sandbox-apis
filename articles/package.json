@@ -1,0 +1,19 @@
+{
+  "name": "ecosy-sandbox-apis-articles",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.87.0"
+  },
+  "dependencies": {
+    "@ecosy/classable": "^0.2.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "tsc --noEmit",
+    "deploy": "yarn build && wrangler deploy"
+  }
+}
